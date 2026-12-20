@@ -79,8 +79,6 @@ gerencia conteúdos, vídeos associados e o progresso assistido.
    ```
 
    Os testes de contexto precisam de uma configuração válida de banco de dados.
-   Use um banco local de desenvolvimento: inicializar a aplicação também pode
-   aplicar atualizações de schema conforme `spring.jpa.hibernate.ddl-auto=update`.
 
 ## Como usar a API
 
